@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basketball International Map</title>
+  <link rel="stylesheet" href="map.css" />
+</head>
+
+<div class="image-container">
+
+  <img src="map.png" alt="map">
+
+  <!-- Point 1 -->
+  <div class="hotspot" style="top:55%; left:54%;">
+        <!-- hotspot icon -->
+    <img class="hotspot-icon" src="egyptcircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="AliCard.png">
+        <img class="card-back" src="Ali_back.png">
+    </div>
+  </div>
+
+  <!-- Point 2 -->
+  <div class="hotspot" style="top:48%; left:27%;">
+    <img class="hotspot-icon" src="canadacircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="GoodeCard.png">
+        <img class="card-back" src="Goode_back.png">
+    </div>
+  </div>
+
+  <!-- Point 3 -->
+  <div class="hotspot" style="top:79%; left:33%;">
+    <img class="hotspot-icon" src="uruguaycircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="GuzCard.png">
+        <img class="card-back" src="Guz_back.png">
+    </div>
+  </div>
+
+  <!-- Point 4 -->
+  <div class="hotspot" style="top:46%; left:46%;">
+    <img class="hotspot-icon" src="francecircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="JessCard.png">
+        <img class="card-back" src="Jess_back.png">
+    </div>
+  </div>
+
+  <!-- Point 5 -->
+  <div class="hotspot" style="top:57%; left:59%;">
+    <img class="hotspot-icon" src="qatarcircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="MousaCard.png">
+        <img class="card-back" src="Mousa_back.png">
+    </div>
+  </div>
+
+  <!-- Point 6 -->
+  <div class="hotspot" style="top:47%; left:49%;">
+    <img class="hotspot-icon" src="sloveniacircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="PeterCard.png">
+        <img class="card-back" src="Peter_back.png">
+    </div>
+  </div>
+
+  <!-- Point 7 -->
+  <div class="hotspot" style="top:82%; left:88%;">
+    <img class="hotspot-icon" src="newZcircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="PlumtreeCard.png">
+        <img class="card-back" src="Plumtree_back.png">
+    </div>
+  </div>
+
+  <!-- Point 8 -->
+  <div class="hotspot" style="top:48%; left:52%;">
+    <img class="hotspot-icon" src="serbiacircle.png" alt="point">
+
+    <div class="card">
+        <img class="card-front" src="TarlacCard.png">
+        <img class="card-back" src="Tarlac_back.png">
+    </div>
+  </div>
+
+  <script>
+
+    document.querySelectorAll(".card")
+    .forEach(card => {
+
+    card.addEventListener("click", () => {
+
+        card.classList.toggle("flipped");
+
+    });
+
+    });
+
+    </script>
+
+</div>
