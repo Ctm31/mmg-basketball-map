@@ -82,3 +82,8 @@
   pointer-events: auto;
 
 }
+
+.hotspot.open .card {
+  opacity: 1;
+  pointer-events: auto;
+}

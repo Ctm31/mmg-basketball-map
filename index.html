@@ -93,15 +93,27 @@
 
   <script>
 
-    document.querySelectorAll(".card")
-    .forEach(card => {
+    document.querySelectorAll(".hotspot").forEach(hotspot => {
 
-    card.addEventListener("click", () => {
+    const card = hotspot.querySelector(".card");
+
+    hotspot.addEventListener("click", (e) => {
+
+        e.stopPropagation();
+
+        hotspot.classList.toggle("open");
 
         card.classList.toggle("flipped");
 
     });
 
+    });
+
+    document.addEventListener("click", () => {
+    document.querySelectorAll(".hotspot").forEach(h => {
+        h.classList.remove("open");
+        h.querySelector(".card").classList.remove("flipped");
+    });
     });
 
     </script>
